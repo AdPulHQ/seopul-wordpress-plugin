@@ -1,0 +1,7 @@
+release/
+dist/
+vendor/
+node_modules/
+*.zip
+.DS_Store
+.env
